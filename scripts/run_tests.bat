@@ -1,0 +1,1 @@
+lune run tests/aho.test.luau

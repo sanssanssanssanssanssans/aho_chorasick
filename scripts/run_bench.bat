@@ -1,0 +1,1 @@
+lune run tests/bench.test.luau
